@@ -1,14 +1,18 @@
 # Visit with Us — Enterprise MLOps
 
+[![MLOps Pipeline](https://github.com/ani27051982/visit-with-us-mlops/actions/workflows/pipeline.yml/badge.svg?branch=main)](https://github.com/ani27051982/visit-with-us-mlops/actions/workflows/pipeline.yml)
+[![Streamlit Validation](https://github.com/ani27051982/visit-with-us-mlops/actions/workflows/streamlit-validation.yml/badge.svg?branch=main)](https://github.com/ani27051982/visit-with-us-mlops/actions/workflows/streamlit-validation.yml)
+![Python](https://img.shields.io/badge/Python-3.11-3776AB?logo=python&logoColor=white)
+![Scikit-learn](https://img.shields.io/badge/Scikit--learn-ML-F7931E?logo=scikitlearn&logoColor=white)
+![XGBoost](https://img.shields.io/badge/XGBoost-Gradient%20Boosting-337AB7)
+![Streamlit](https://img.shields.io/badge/Streamlit-Live%20App-FF4B4B?logo=streamlit&logoColor=white)
+![Pytest](https://img.shields.io/badge/Pytest-Automated%20Testing-0A9EDC?logo=pytest&logoColor=white)
+![Google Colab](https://img.shields.io/badge/Google%20Colab-Notebooks-F9AB00?logo=googlecolab&logoColor=white)
+![Project](https://img.shields.io/badge/Project-Enterprise%20MLOps-blue)
+
 <!-- GITHUB_ACTIONS_BADGES_START -->
 
 ## 🔄 CI/CD Pipeline Status
-
-The following badges display the current GitHub Actions
-workflow status for the `main` branch.
-
-[![MLOps Pipeline](https://github.com/ani27051982/visit-with-us-mlops/actions/workflows/pipeline.yml/badge.svg?branch=main)](https://github.com/ani27051982/visit-with-us-mlops/actions/workflows/pipeline.yml)
-[![Streamlit Validation](https://github.com/ani27051982/visit-with-us-mlops/actions/workflows/streamlit-validation.yml/badge.svg?branch=main)](https://github.com/ani27051982/visit-with-us-mlops/actions/workflows/streamlit-validation.yml)
 
 ### Automated Workflow Verification
 
