@@ -68,3 +68,9 @@ published-models/*.tmp
 # Generated experiments and reports
 # Serialized models
 # Temporary published artifacts
+
+# Test coverage output
+.coverage
+coverage.xml
+coverage-*.xml
+.coverage-badges/

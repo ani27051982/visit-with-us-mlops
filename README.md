@@ -2,6 +2,8 @@
 
 [![MLOps Pipeline](https://github.com/ani27051982/visit-with-us-mlops/actions/workflows/pipeline.yml/badge.svg?branch=main)](https://github.com/ani27051982/visit-with-us-mlops/actions/workflows/pipeline.yml)
 [![Streamlit Validation](https://github.com/ani27051982/visit-with-us-mlops/actions/workflows/streamlit-validation.yml/badge.svg?branch=main)](https://github.com/ani27051982/visit-with-us-mlops/actions/workflows/streamlit-validation.yml)
+[![pipeline coverage](https://img.shields.io/endpoint?url=https://raw.githubusercontent.com/ani27051982/visit-with-us-mlops/badges/coverage-pipeline.json)](https://github.com/ani27051982/visit-with-us-mlops/actions/workflows/pipeline.yml)
+[![app coverage](https://img.shields.io/endpoint?url=https://raw.githubusercontent.com/ani27051982/visit-with-us-mlops/badges/coverage-app.json)](https://github.com/ani27051982/visit-with-us-mlops/actions/workflows/streamlit-validation.yml)
 ![Python](https://img.shields.io/badge/Python-3.11-3776AB?logo=python&logoColor=white)
 ![Scikit-learn](https://img.shields.io/badge/Scikit--learn-ML-F7931E?logo=scikitlearn&logoColor=white)
 ![XGBoost](https://img.shields.io/badge/XGBoost-Gradient%20Boosting-337AB7)

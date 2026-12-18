@@ -1,0 +1,6 @@
+# Test tooling, installed alongside requirements.txt (app) or
+# requirements-train.txt (pipeline). matplotlib and seaborn are
+# needed by the chart helpers in src/utils/common.py.
+pytest-cov==7.1.0
+matplotlib==3.11.2
+seaborn==0.13.2
